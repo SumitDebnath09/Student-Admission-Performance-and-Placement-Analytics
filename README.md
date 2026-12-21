@@ -248,17 +248,3 @@ Contributions are welcome.
 5. Open a Pull Request
 
 ---
-
-## 📄 License
-This project is licensed under the **MIT License**. See the `LICENSE` file for details.
-
----
-
-## 👤 Author
-**<Your Name>**
-- GitHub: [@<your-username>](https://github.com/<your-username>)
-- LinkedIn: [<your-profile>](https://linkedin.com/in/<your-profile>)
-- Email: <your-email@example.com>
-
----
-⭐ If you found this project helpful, consider giving it a star!
