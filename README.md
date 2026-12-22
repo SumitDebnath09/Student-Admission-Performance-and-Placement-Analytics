@@ -1,0 +1,9 @@
+- Project name
+- Project objective
+- Business problem
+- Project scope
+- Technology stack
+- Folder structure
+- Installation instructions
+- Execution instructions
+- Team contribution details
