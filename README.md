@@ -1,0 +1,3 @@
+Project Name- Student Admission, Performance and Placement Analytics
+Project Objective- The main objective of this project is to analyze student admission data, academic performance, and placement records to generate meaningful insights that help educational institutions make data-driven decisions.
+Business Problem- Educational institutions generate large amounts of student-related data, including admission details, academic records, attendance, and placement information. However, managing and analyzing this data manually can be time-consuming and inefficient.
