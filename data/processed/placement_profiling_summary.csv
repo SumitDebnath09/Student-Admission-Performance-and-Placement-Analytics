@@ -1,0 +1,7 @@
+Column,Data_Type,Missing_Count,Missing_Percentage,Unique_Count,Dataset
+student_id,object,0,0.0,21282,placement
+course_id,object,0,0.0,8,placement
+placement_status,object,0,0.0,4,placement
+hiring_company,object,11058,51.96,15,placement
+salary_lpa,float64,11058,51.96,560,placement
+placement_date,object,11058,51.96,1273,placement
