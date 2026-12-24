@@ -1,5 +1,5 @@
-Column,Data_Type,Missing_Count,Missing_Percentage,Unique_Count,Dataset
-student_id,object,0,0.0,25958,attendance
-month,object,0,0.0,47,attendance
-classes_held,int64,0,0.0,7,attendance
-classes_attended,int64,0,0.0,24,attendance
+Dataset,Column,Missing Values,Missing Value Percentage,Unique Values,Datatypes
+attendance,student_id,0,0.0,25958,object
+attendance,month,0,0.0,47,object
+attendance,classes_held,0,0.0,7,int64
+attendance,classes_attended,0,0.0,24,int64

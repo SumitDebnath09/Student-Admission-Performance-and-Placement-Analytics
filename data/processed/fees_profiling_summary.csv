@@ -1,8 +1,8 @@
-Column,Data_Type,Missing_Count,Missing_Percentage,Unique_Count,Dataset
-student_id,object,0,0.0,25958,fees
-course_id,object,0,0.0,8,fees
-course_fee,float64,0,0.0,7,fees
-discount_amount,float64,0,0.0,20,fees
-net_fee,float64,0,0.0,28,fees
-fee_paid,float64,0,0.0,6594,fees
-fee_pending,float64,0,0.0,6487,fees
+Dataset,Column,Missing Values,Missing Value Percentage,Unique Values,Datatypes
+fees,student_id,0,0.0,25958,object
+fees,course_id,0,0.0,8,object
+fees,course_fee,0,0.0,7,float64
+fees,discount_amount,0,0.0,20,float64
+fees,net_fee,0,0.0,28,float64
+fees,fee_paid,0,0.0,6594,float64
+fees,fee_pending,0,0.0,6487,float64
