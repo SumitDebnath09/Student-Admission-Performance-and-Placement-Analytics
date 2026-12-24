@@ -1,0 +1,18 @@
+
+# Virtual environment
+.venv/ #ignore's virtual environment
+venv/  #Ignore's another common environment folder
+
+# Python cache
+__pycache__/    #Ignore's  Python cache files
+*.py[cod]       #Ignore's  compiled Python files
+
+# Jupyter temporary files
+.ipynb_checkpoints/      #Ignore's  temporary Jupyter files
+
+# Environment variables
+.env                       #Ignore's  environment variables and secrets
+
+# System files
+.DS_Store                   #Ignore's  macOS system files
+Thumbs.db                   #Ignore's  Windows thumbnail files
