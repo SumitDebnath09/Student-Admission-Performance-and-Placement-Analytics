@@ -1,0 +1,6 @@
+Dataset,Column,Missing Values,Missing Value Percentage,Unique Values,Datatypes
+students,student_id,0,0.0,60000,object
+students,gender,0,0.0,2,object
+students,age,0,0.0,13,int64
+students,city,0,0.0,8,object
+students,qualification,0,0.0,7,object
