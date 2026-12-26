@@ -1,0 +1,7 @@
+Dataset,Total_Rows,Total_Columns,Missing_Values,Duplicate_Rows
+students,60000,5,0,0
+admissions,60000,10,55328,0
+attendance,124494,4,0,0
+performance,25958,7,32601,0
+placement,21282,6,33174,0
+fees,25958,7,0,0
