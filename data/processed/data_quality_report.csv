@@ -1,7 +1,8 @@
-Dataset,Total_Rows,Total_Columns,Missing_Values,Duplicate_Rows
-students,60000,5,0,0
-admissions,60000,10,55328,0
-attendance,124494,4,0,0
-performance,25958,7,32601,0
-placement,21282,6,33174,0
-fees,25958,7,0,0
+Dataset,Rows,Missing_Values,Duplicate_Rows
+students,60000,0,0
+admissions,60000,55328,0
+attendance,124494,0,0
+performance,25958,32601,0
+placement,21282,33174,0
+fees,25958,0,0
+final_student_dataset,60000,621071,0

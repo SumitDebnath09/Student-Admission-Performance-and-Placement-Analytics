@@ -1,0 +1,8 @@
+Dataset,Original_Rows,Unique_Students
+students,60000,60000
+admissions,60000,60000
+attendance,124494,25958
+performance,25958,25958
+placement,21282,21282
+fees,25958,25958
+final_student_dataset,60000,60000
