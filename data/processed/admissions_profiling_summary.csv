@@ -1,0 +1,11 @@
+Column,Data_Type,Missing_Count,Missing_Percentage,Unique_Count,Dataset
+student_id,str,0,0.0,60000,admissions
+enquiry_date,str,0,0.0,1430,admissions
+lead_source,str,0,0.0,6,admissions
+course_id,str,0,0.0,8,admissions
+course_name,str,0,0.0,8,admissions
+duration_months,int64,0,0.0,5,admissions
+registered,str,0,0.0,2,admissions
+registration_date,str,21286,35.48,1430,admissions
+admitted,str,0,0.0,2,admissions
+admission_date,str,34042,56.74,1428,admissions

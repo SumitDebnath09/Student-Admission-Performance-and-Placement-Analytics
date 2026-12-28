@@ -1,0 +1,6 @@
+Column,Data_Type,Missing_Count,Missing_Percentage,Unique_Count,Dataset
+student_id,str,0,0.0,60000,students
+gender,str,0,0.0,2,students
+age,int64,0,0.0,13,students
+city,str,0,0.0,8,students
+qualification,str,0,0.0,7,students
