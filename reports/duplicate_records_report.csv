@@ -1,0 +1,7 @@
+dataset,original_records,duplicates_removed,cleaned_records
+admissions,60000,0,60000
+attendance,124494,0,124494
+fees,25958,0,25958
+performance,25958,0,25958
+placement,21282,0,21282
+students,60000,0,60000

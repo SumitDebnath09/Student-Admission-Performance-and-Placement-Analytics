@@ -1,0 +1,7 @@
+dataset,original_records,cleaned_records,total_columns,duplicates_removed,missing_before,missing_after,missing_handled,invalid_date_values,memory_usage_mb
+admissions,60000,60000,10,0,55328,0,55328,0,20.97
+attendance,124494,124494,4,0,0,0,0,0,15.2
+fees,25958,25958,7,0,0,0,0,0,3.66
+performance,25958,25958,7,0,32601,0,32601,0,7.02
+placement,21282,21282,6,0,33174,3,33171,0,4.95
+students,60000,60000,5,0,0,0,0,0,12.97

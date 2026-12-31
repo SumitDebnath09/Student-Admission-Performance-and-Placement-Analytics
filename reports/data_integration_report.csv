@@ -1,0 +1,7 @@
+dataset,total_records,student_id_exists,student_id_missing,unique_student_ids,duplicate_student_ids
+admissions,60000,True,0,60000,0
+attendance,124494,True,0,25958,98536
+fees,25958,True,0,25958,0
+performance,25958,True,0,25958,0
+placement,21282,True,0,21282,0
+students,60000,True,0,60000,0
