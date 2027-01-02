@@ -1,0 +1,9 @@
+dataset,column,missing_before,missing_after
+admissions,registration_date,21286,21286
+admissions,admission_date,34042,34042
+performance,dropout_risk,23249,0
+performance,final_marks,4676,4676
+performance,grade,4676,0
+placement,hiring_company,11058,0
+placement,salary_lpa,11058,11058
+placement,placement_date,11058,11058

@@ -1,0 +1,43 @@
+dataset,check,invalid_records
+students,invalid student_id,0
+students,repeated key,0
+students,unexpected value in gender,0
+students,unexpected value in city,0
+students,unexpected value in qualification,0
+admissions,invalid student_id,0
+admissions,repeated key,0
+admissions,unexpected value in lead_source,0
+admissions,unexpected value in course_name,0
+admissions,unexpected value in registered,0
+admissions,unexpected value in admitted,0
+attendance,invalid student_id,0
+attendance,repeated key,0
+performance,invalid student_id,0
+performance,repeated key,0
+performance,unexpected value in course_status,0
+performance,unexpected value in dropout_risk,0
+performance,unexpected value in grade,0
+placement,invalid student_id,0
+placement,repeated key,0
+placement,unexpected value in placement_status,0
+fees,invalid student_id,0
+fees,repeated key,0
+students,age outside 16-60,0
+admissions,registration date does not match flag,0
+admissions,admission date does not match flag,0
+admissions,registration before enquiry,0
+admissions,admission before registration,0
+attendance,attended more than held,0
+attendance,negative attendance,0
+performance,attendance_pct outside 0-100,0
+performance,marks outside 0-100,0
+performance,marks do not match course status,0
+performance,grade does not match marks,0
+placement,salary outside 0-50 LPA,0
+placement,salary does not match status,0
+placement,placement date does not match status,0
+fees,negative amount,0
+fees,wrong net_fee,0
+fees,wrong fee_pending,0
+final_student_dataset,repeated student_id,0
+final_student_dataset,admitted student without fees,0

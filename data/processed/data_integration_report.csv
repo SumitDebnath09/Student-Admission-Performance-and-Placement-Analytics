@@ -1,0 +1,12 @@
+joined_dataset,join_type,rows_before,rows_after,matched_students,dataset,rows,unique_students,ids_not_in_students
+admissions,left,60000.0,60000.0,60000.0,,,,
+attendance,left,60000.0,60000.0,25958.0,,,,
+performance,left,60000.0,60000.0,25958.0,,,,
+placement,left,60000.0,60000.0,21282.0,,,,
+fees,left,60000.0,60000.0,25958.0,,,,
+,,,,,students,60000.0,60000.0,0.0
+,,,,,admissions,60000.0,60000.0,0.0
+,,,,,attendance,124494.0,25958.0,0.0
+,,,,,performance,25958.0,25958.0,0.0
+,,,,,placement,21282.0,21282.0,0.0
+,,,,,fees,25958.0,25958.0,0.0
